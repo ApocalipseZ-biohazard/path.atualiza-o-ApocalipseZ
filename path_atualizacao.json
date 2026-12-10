@@ -1,0 +1,24 @@
+{
+  "version": "1.5.3",
+  "channel": "stable",
+  "released": "2026-12-07",
+  "changelog": [
+    "Corrigido crash ao abrir o inventário",
+    "Adicionado mod X"
+  ],
+  "files": [
+    {
+      "path": "mods/meumod-1.4.2.jar",
+      "sha256": "a1b2c3...",
+      "size": 2048576,
+      "url": "https://cdn.seusite.com/files/a1b2c3..."
+    },
+    {
+      "path": "config/default.toml",
+      "sha256": "d4e5f6...",
+      "size": 1024,
+      "url": "https://cdn.seusite.com/files/d4e5f6...",
+      "keep_user_changes": true
+    }
+  ]
+}
